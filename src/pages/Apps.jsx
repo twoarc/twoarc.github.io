@@ -7,6 +7,8 @@ import heroImg from "../assets/apps-hero.webp";
 import app1Img from "../assets/app_icon.png";
 import goalxImg from "../assets/goalx_icon.webp";
 import diaryImg from "../assets/diary_icon.webp";
+import heartRateImg from "../assets/heartrate_icon.webp";
+import foodRankingImg from "../assets/foodranking_icon.webp";
 
 import googlePlayBadge from "../assets/google-play-badge.png";
 import appStoreBadge from "../assets/app-store-badge.png";
@@ -71,6 +73,26 @@ const APPS = [
     image: diaryImg,
     googlePlayUrl: "https://play.google.com/store/apps/details?id=com.twoarc.diary",
     appStoreUrl: "https://apps.apple.com/tr/app/my-diary-kilitli-g%C3%BCnl%C3%BCk/id6820505323?l=tr",
+  },
+  {
+    id: "heart-rate",
+    name: "Heart Rate & Blood Sugar",
+    desc:
+      "Pulsio measures your heart rate with your phone's camera and flash: place your fingertip on the rear camera and see your pulse, HRV, and estimates of stress, tension, and energy. Log your blood pressure, blood sugar, and weight, follow your steps, and build healthy habits with self-checks and reminders. Your data stays on your device. For general wellness only, not a medical device.",
+    image: heartRateImg,
+    googlePlayUrl: "https://play.google.com/store/apps/details?id=com.twoarc.heartrate",
+    appStoreUrl: "https://apps.apple.com/app/id6842190618",
+    comingSoon: true,
+  },
+  {
+    id: "food-ranking",
+    name: "Food Ranking: Filter Challenge",
+    desc:
+      "Food Ranking is a food ranking filter challenge you play on camera. A random food appears above your head, you pick its spot from 1 to 10, and you never know what comes next. Rank burgers, pizza, desserts, and more, make your own ranking from your photos, and share the funny videos with friends.",
+    image: foodRankingImg,
+    googlePlayUrl: "https://play.google.com/store/apps/details?id=com.twoarc.foodranking",
+    appStoreUrl: "https://apps.apple.com/app/id6839614942",
+    comingSoon: true,
   },
 ];
 
@@ -195,7 +217,9 @@ function AppRowAnimated({ app, reverse, googlePlayBadge, appStoreBadge }) {
           </p>
 
           <div className="mt-6 md:mt-8 flex gap-5 flex-wrap items-center">
-            {app.googlePlayUrl && (
+            {app.comingSoon ? (
+              <ComingSoonBadge badge={googlePlayBadge} alt="Coming Soon on Google Play" />
+            ) : app.googlePlayUrl && (
               <a
                 href={app.googlePlayUrl}
                 target="_blank"
@@ -210,7 +234,7 @@ function AppRowAnimated({ app, reverse, googlePlayBadge, appStoreBadge }) {
               </a>
             )}
 
-            {app.appStoreUrl ? (
+            {app.appStoreUrl && !app.comingSoon ? (
               <a
                 href={app.appStoreUrl}
                 target="_blank"
@@ -224,21 +248,23 @@ function AppRowAnimated({ app, reverse, googlePlayBadge, appStoreBadge }) {
                 />
               </a>
             ) : (
-              <div className="relative inline-block opacity-60 cursor-not-allowed group">
-                <img
-                  src={appStoreBadge}
-                  alt="Coming Soon on the App Store"
-                  className="h-12 md:h-16 grayscale"
-                />
-                <div className="absolute inset-0 rounded-lg bg-black/40 flex items-center justify-center">
-                  <span className="text-[11px] font-bold text-white px-2 py-1 leading-none tracking-wider whitespace-nowrap drop-shadow-md">
-                    SOON
-                  </span>
-                </div>
-              </div>
+              <ComingSoonBadge badge={appStoreBadge} alt="Coming Soon on the App Store" />
             )}
           </div>
         </div>
+      </div>
+    </div>
+  );
+}
+
+function ComingSoonBadge({ badge, alt }) {
+  return (
+    <div className="relative inline-block cursor-not-allowed">
+      <img src={badge} alt={alt} className="h-12 md:h-16 grayscale opacity-40" />
+      <div className="absolute inset-0 flex items-center justify-center">
+        <span className="rounded-md bg-slate-900 px-3 py-1.5 text-[11px] md:text-xs font-extrabold text-white leading-none tracking-wider whitespace-nowrap shadow-md">
+          COMING SOON
+        </span>
       </div>
     </div>
   );
