@@ -1,7 +1,7 @@
 {
   "default": {
-    "minimumVersion": "1.0.1",
-    "latestVersion": "1.0.1",
+    "minimumVersion": "1.0.0",
+    "latestVersion": "1.0.0",
     "updateUrl": null,
     "updateMessage": null,
     "maintenance": false,
@@ -9,7 +9,5 @@
     "maintenanceUntil": null
   },
   "ios": {},
-  "android": {
-    "updateUrl": "https://play.google.com/store/apps/details?id=com.twoarc.periodtracker"
-  }
+  "android": {}
 }
