@@ -9,6 +9,7 @@ Uygulama yalnız kendi dosyasını okur; birinde yapılan hata diğerlerine doku
 | My Diary | `public/diary/` | https://twoarc.github.io/diary/production.json | https://twoarc.github.io/diary/staging.json |
 | Pulsio (Heart Rate) | `public/heartrate/` | https://twoarc.github.io/heartrate/production.json | https://twoarc.github.io/heartrate/staging.json |
 | GLP-1 | `public/glp1/` | https://twoarc.github.io/glp1/production.json | https://twoarc.github.io/glp1/staging.json |
+| Period Tracker | `public/period-tracker/` | https://twoarc.github.io/period-tracker/production.json | https://twoarc.github.io/period-tracker/staging.json |
 
 Okuyan kod uygulamanın kendi reposunda (`src/services/app-gate/`,
 `src/data/remote/app-config.ts`); belge `docs/integrations/app-gate.md`.
