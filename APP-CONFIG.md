@@ -10,10 +10,13 @@ Uygulama yalnız kendi dosyasını okur; birinde yapılan hata diğerlerine doku
 | Pulsio (Heart Rate) | `public/heartrate/` | https://twoarc.github.io/heartrate/production.json | https://twoarc.github.io/heartrate/staging.json |
 | GLP-1 | `public/glp1/` | https://twoarc.github.io/glp1/production.json | https://twoarc.github.io/glp1/staging.json |
 | Period Tracker | `public/period-tracker/` | https://twoarc.github.io/period-tracker/production.json | https://twoarc.github.io/period-tracker/staging.json |
+| Tidy Room | `public/tidyroom/` | https://twoarc.github.io/tidyroom/production.json | https://twoarc.github.io/tidyroom/staging.json |
 
 Okuyan kod uygulamanın kendi reposunda (`src/services/app-gate/`,
 `src/data/remote/app-config.ts`); belge `docs/integrations/app-gate.md`.
 My Diary'de kararlar app-spec 9AA-9 ve 10-25.
+Tidy Room bir Unity oyunu: kod `Assets/_Project/Scripts/App/Flow/GateFlow.cs`,
+adresler `GateConfig.asset`, belge `Docs/TECH.md` §16 ("Uzaktan yönetim").
 
 ## Yeni uygulama eklemek
 
