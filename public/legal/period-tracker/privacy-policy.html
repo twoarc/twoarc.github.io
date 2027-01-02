@@ -70,7 +70,7 @@
         <li><strong>Your records stay on your device.</strong> Your period dates, flow, moods, symptoms, notes, answers and estimates are stored only on your device. We have no server that stores them.</li>
         <li><strong>No account.</strong> The Application does not ask for your email address or phone number. You may type a name for yourself; it stays on your device too.</li>
         <li><strong>No ads in the Application.</strong> We do advertise the Application elsewhere, and use Tenjin to learn which ad led to an install. Tenjin receives device identifiers, never your records, and you can turn it off.</li>
-        <li><strong>Limited usage data.</strong> To improve the Application we collect usage and error data that contains none of your records and does not identify you by name.</li>
+        <li><strong>Limited usage data.</strong> To improve the Application we collect usage and error data that contains none of your records and does not identify you by name. You can turn it off.</li>
         <li><strong>Purchases</strong> are handled by Apple or Google. We use RevenueCat to check whether your subscription is active.</li>
         <li>We do not sell your personal data.</li>
       </ul>
@@ -102,7 +102,7 @@
     <p><strong>Widgets and notifications.</strong> If you add the widget to your home screen, it can show the day and phase of your cycle. Reminders can mention your period, fertile days, cycle phase or a feeling you have noted before. Anyone who can see your screen can see this information. With <em>Settings → Discreet mode</em>, the widget and the notifications do not mention your cycle. You can also remove the widget and turn off notifications at any time.</p>
 
     <h2>4. Usage data and error reports (PostHog)</h2>
-    <p>We use PostHog to understand how the Application is used and to find and fix errors. The Application automatically sends the following:</p>
+    <p>We use PostHog to understand how the Application is used and to find and fix errors. The Application automatically sends the following unless you turn it off:</p>
     <ul>
       <li><strong>Usage events:</strong> the Application being installed, updated, opened or sent to the background; which screens are viewed (the type of screen only, never what is on it and never a date); and the use of a few features. For example, we learn that a day's record was saved or deleted (never its content, nor whether it was a period day), that a letter was opened or shared, that a backup file was saved or restored, and that all data was deleted. We also receive the steps of the purchase flow, such as which subscription screen was shown and whether it was closed or led to a purchase.</li>
       <li><strong>Error reports:</strong> technical error messages and stack traces when something goes wrong.</li>
@@ -111,7 +111,7 @@
     </ul>
     <p><strong>No location.</strong> We have configured PostHog not to derive a location from your device's IP address and not to keep the IP address.</p>
     <p><strong>Never sent:</strong> your period dates, flow, moods, symptoms, notes, estimates, your answers in the introduction, the names you typed and the contents of backup files and shared pictures. Usage data is not linked to your identity, is not used for advertising and is not combined with data from other companies. PostHog stores this data in the European Union on our behalf.</p>
-    <p><strong>Your choice.</strong> The Application has no setting that turns usage data off. <em>Delete all my data</em> (section 10) replaces the random identifier with a new one, so that later data cannot be linked to earlier data. Uninstalling the Application ends the collection.</p>
+    <p><strong>Your choice.</strong> You can turn usage data off at any time in <em>Settings → Usage data</em>. From then on the Application sends no usage events or error reports to PostHog. <em>Delete all my data</em> (section 10) also replaces the random identifier with a new one, so that later data cannot be linked to earlier data.</p>
 
     <h2>5. Purchases</h2>
     <p>The Application is used with an auto-renewing subscription.</p>
@@ -171,7 +171,7 @@
     <h2>11. Legal bases</h2>
     <p>Where the EU or UK General Data Protection Regulation (GDPR) or the Turkish Personal Data Protection Law No. 6698 (KVKK) applies, we rely on:</p>
     <ul>
-      <li><strong>legitimate interests</strong> (GDPR Art. 6(1)(f); KVKK Art. 5(2)(f)) for usage data and error reports, which we use to keep the Application working and to improve it (section 4), for the app status file, for replying to your messages and for ad measurement in the countries where the Application does not ask for your permission (section 6);</li>
+      <li><strong>legitimate interests</strong> (GDPR Art. 6(1)(f); KVKK Art. 5(2)(f)) for usage data and error reports, which we use to keep the Application working and to improve it and which you can turn off at any time (section 4), for the app status file, for replying to your messages and for ad measurement in the countries where the Application does not ask for your permission (section 6);</li>
       <li><strong>consent</strong> (GDPR Art. 6(1)(a); KVKK Art. 5(1)) for ad measurement in the European Economic Area, the United Kingdom and Switzerland. You can withdraw it at any time as described in section 6;</li>
       <li><strong>performance of a contract</strong> (GDPR Art. 6(1)(b); KVKK Art. 5(2)(c)) for purchases and the subscription;</li>
       <li><strong>legal obligations</strong> (GDPR Art. 6(1)(c); KVKK Art. 5(2)(ç)) for keeping purchase records and answering lawful requests.</li>
@@ -213,7 +213,7 @@
         <li><strong>Kayıtlarınız cihazınızda kalır.</strong> Regl tarihleriniz, akış, ruh hâliniz, belirtileriniz, notlarınız, cevaplarınız ve tahminleriniz yalnız cihazınızda saklanır. Bunları saklayan bir sunucumuz yoktur.</li>
         <li><strong>Hesap yok.</strong> Uygulama e-posta adresinizi ya da telefon numaranızı istemez. Kendinize bir ad yazabilirsiniz; o da cihazınızda kalır.</li>
         <li><strong>Uygulamada reklam yok.</strong> Uygulamanın reklamını başka yerlerde yaparız ve bir yüklemenin hangi reklamdan geldiğini öğrenmek için Tenjin kullanırız. Tenjin cihaz kimliklerini alır, kayıtlarınızı asla almaz; ölçümü kapatabilirsiniz.</li>
-        <li><strong>Sınırlı kullanım verisi.</strong> Uygulamayı geliştirmek için, kayıtlarınızın hiçbirini içermeyen ve sizi adınızla tanımlamayan kullanım ve hata verileri toplarız.</li>
+        <li><strong>Sınırlı kullanım verisi.</strong> Uygulamayı geliştirmek için, kayıtlarınızın hiçbirini içermeyen ve sizi adınızla tanımlamayan kullanım ve hata verileri toplarız. Bunu kapatabilirsiniz.</li>
         <li><strong>Satın almaları</strong> Apple ya da Google işler. Aboneliğinizin açık olup olmadığını RevenueCat ile kontrol ederiz.</li>
         <li>Kişisel verilerinizi satmayız.</li>
       </ul>
@@ -245,7 +245,7 @@
     <p><strong>Widget'lar ve bildirimler.</strong> Ana ekranınıza widget eklerseniz döngünüzün gününü ve evresini gösterebilir. Hatırlatmalar reglinizden, doğurgan günlerden, döngü evresinden ya da daha önce not ettiğiniz bir histen söz edebilir. Ekranınızı görebilen herkes bu bilgileri görebilir. <em>Ayarlar → Gizli mod</em> açıkken widget ve bildirimler döngünüzden söz etmez. Widget'ı kaldırabilir, bildirimleri istediğiniz zaman kapatabilirsiniz.</p>
 
     <h2>4. Kullanım verileri ve hata raporları (PostHog)</h2>
-    <p>Uygulamanın nasıl kullanıldığını anlamak, hataları bulup düzeltmek için PostHog kullanırız. Uygulama aşağıdakileri kendiliğinden gönderir:</p>
+    <p>Uygulamanın nasıl kullanıldığını anlamak, hataları bulup düzeltmek için PostHog kullanırız. Siz kapatmadığınız sürece Uygulama aşağıdakileri kendiliğinden gönderir:</p>
     <ul>
       <li><strong>Kullanım olayları:</strong> Uygulamanın yüklenmesi, güncellenmesi, açılması ya da arka plana alınması; hangi ekranların görüntülendiği (yalnız ekranın türü; içinde ne olduğu ve tarih asla); ve birkaç özelliğin kullanımı. Örneğin bir günün kaydının yapıldığını ya da silindiğini (içeriğini ve regl günü olup olmadığını asla), bir mektubun açıldığını ya da paylaşıldığını, yedek dosyası kaydedildiğini ya da geri yüklendiğini ve bütün verilerin silindiğini öğreniriz. Ayrıca satın alma akışının adımlarını (örneğin hangi abonelik ekranının gösterildiği, kapatılıp kapatılmadığı ya da satın almayla sonuçlanıp sonuçlanmadığı) alırız.</li>
       <li><strong>Hata raporları:</strong> bir şey ters gittiğinde teknik hata mesajları ve yığın izleri.</li>
@@ -254,7 +254,7 @@
     </ul>
     <p><strong>Konum yok.</strong> PostHog'u, cihazınızın IP adresinden konum çıkarmayacak ve IP adresini saklamayacak şekilde ayarladık.</p>
     <p><strong>Asla gönderilmeyenler:</strong> regl tarihleriniz, akış, ruh hâliniz, belirtileriniz, notlarınız, tahminleriniz, tanıtımdaki cevaplarınız, yazdığınız adlar ve yedek dosyalarıyla paylaşılan resimlerin içeriği. Kullanım verileri kimliğinizle ilişkilendirilmez, reklam için kullanılmaz ve başka şirketlerin verileriyle birleştirilmez. PostHog bu verileri bizim adımıza Avrupa Birliği'nde saklar.</p>
-    <p><strong>Seçiminiz.</strong> Uygulamada kullanım verilerini kapatan bir ayar yoktur. <em>Tüm verilerimi sil</em> (10. bölüm) rastgele kimliği yenisiyle değiştirir; böylece sonraki veriler öncekilerle ilişkilendirilemez. Uygulamayı kaldırdığınızda toplama biter.</p>
+    <p><strong>Seçim sizin.</strong> Kullanım verilerini istediğiniz zaman <em>Ayarlar → Kullanım verileri</em>'nden kapatabilirsiniz. Kapattıktan sonra Uygulama PostHog'a kullanım olayı ya da hata raporu göndermez. <em>Tüm verilerimi sil</em> (10. bölüm) de rastgele kimliği yenisiyle değiştirir; böylece sonraki veriler öncekilerle ilişkilendirilemez.</p>
 
     <h2>5. Satın almalar</h2>
     <p>Uygulama, otomatik yenilenen bir abonelikle kullanılır.</p>
@@ -314,7 +314,7 @@
     <h2>11. Hukuki sebepler</h2>
     <p>AB ya da Birleşik Krallık Genel Veri Koruma Tüzüğü (GDPR) veya 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) uygulandığında şu hukuki sebeplere dayanırız:</p>
     <ul>
-      <li>Uygulamanın çalışmasını sürdürmek ve onu geliştirmek için kullandığımız kullanım verileri (4. bölüm) ve hata raporları, uygulama durum dosyası, mesajlarınıza yanıt vermek ve Uygulamanın izninizi istemediği ülkelerde reklam ölçümü (6. bölüm) için <strong>meşru menfaat</strong> (GDPR md. 6(1)(f); KVKK md. 5(2)(f));</li>
+      <li>Uygulamanın çalışmasını sürdürmek ve onu geliştirmek için kullandığımız ve istediğiniz zaman kapatabileceğiniz (4. bölüm) kullanım verileri ve hata raporları, uygulama durum dosyası, mesajlarınıza yanıt vermek ve Uygulamanın izninizi istemediği ülkelerde reklam ölçümü (6. bölüm) için <strong>meşru menfaat</strong> (GDPR md. 6(1)(f); KVKK md. 5(2)(f));</li>
       <li>Avrupa Ekonomik Alanı'nda, Birleşik Krallık'ta ve İsviçre'de reklam ölçümü için <strong>açık rıza</strong> (GDPR md. 6(1)(a); KVKK md. 5(1)). Rızanızı 6. bölümde anlatıldığı gibi istediğiniz zaman geri alabilirsiniz;</li>
       <li>satın almalar ve abonelik için <strong>sözleşmenin ifası</strong> (GDPR md. 6(1)(b); KVKK md. 5(2)(c));</li>
       <li>satın alma kayıtlarını saklamak ve hukuka uygun taleplere yanıt vermek için <strong>hukuki yükümlülük</strong> (GDPR md. 6(1)(c); KVKK md. 5(2)(ç)).</li>
